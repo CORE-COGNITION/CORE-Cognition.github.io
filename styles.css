@@ -241,7 +241,7 @@ strong { color: var(--brand); }
 /* ---------- People grid -------------------------------------------------- */
 .people-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 28px 24px;
   margin: 1.2rem 0 0;
 }
@@ -355,4 +355,5 @@ strong { color: var(--brand); }
   h1 { font-size: 1.7rem; }
   .site-header__inner { padding: 16px 20px; }
   main { padding: 0 16px; }
+  .people-grid { grid-template-columns: repeat(2, 1fr); }
 }
